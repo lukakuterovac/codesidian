@@ -1,0 +1,21 @@
+{
+  "name": "codesidian",
+  "displayName": "Codesidian",
+  "description": "An Obsidian inspired color theme.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Codesidian",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Codesidian-color-theme.json"
+      }
+    ]
+  }
+}
