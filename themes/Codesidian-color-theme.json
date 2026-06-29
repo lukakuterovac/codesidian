@@ -259,7 +259,7 @@
 		{
 			"scope": "comment",
 			"settings": {
-				"foreground": "#666666A6",
+				"foreground": "#d5d5d5a6",
 				"fontStyle": "italic"
 			}
 		},
@@ -290,13 +290,13 @@
 		{
 			"scope": "constant.language.boolean.true",
 			"settings": {
-				"foreground": "#a882ff"
+				"foreground": "#1c7c54"
 			}
 		},
 		{
 			"scope": "constant.language.boolean.false",
 			"settings": {
-				"foreground": "#a882ff"
+				"foreground": "#ef233c"
 			}
 		},
 		{
