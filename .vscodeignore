@@ -1,5 +1,9 @@
 .vscode/**
 .vscode-test/**
 .gitignore
+.gitattributes
 vsc-extension-quickstart.md
 docs/
+node_modules/**
+**/*.vsix
+**/.DS_Store

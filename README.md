@@ -1,70 +1,43 @@
 # Codesidian
 
-An Obsidian-inspired dark color theme for Visual Studio Code.
+A dark color theme for Visual Studio Code, inspired by [Obsidian](https://obsidian.md).
 
-## Building the theme
+## Screenshots
 
-This is a VS Code color theme extension. "Building" means packaging it into an
-installable `.vsix` file with `[vsce](https://github.com/microsoft/vscode-vsce)`,
-the official VS Code Extension Manager.
+*(Coming soon)*
 
-### Prerequisites
+## Installation
 
-- [Node.js](https://nodejs.org/) (which includes `npm`)
-- The `vsce` CLI. Either install it globally:
-  ```sh
-  npm install -g @vscode/vsce
-  ```
-  or run it on demand without installing (`npx @vscode/vsce ...`).
+1. Open VS Code
+2. Open the Extensions view (`Cmd+Shift+X` on macOS, `Ctrl+Shift+X` on Windows/Linux)
+3. Search for **Codesidian**
+4. Click **Install**
+5. Press `Cmd+K Cmd+T` (`Ctrl+K Ctrl+T`) and select **Codesidian**
 
-### Package into a `.vsix`
+## Features
 
-From the project root:
+- Carefully chosen color palette inspired by Obsidian's UI
+- Optimized for readability and reduced eye strain
+- Supports all common programming languages
 
-```sh
-vsce package
+## Recommended settings
+
+For the full Obsidian-like experience, consider using these editor settings:
+
+```jsonc
+{
+  "editor.fontFamily": "JetBrains Mono, Fira Code, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.cursorBlinking": "solid",
+  "editor.cursorStyle": "line",
+  "workbench.colorTheme": "Codesidian"
+}
 ```
 
-This produces `codesidian-<version>.vsix` (e.g. `codesidian-0.0.1.vsix`), where
-the version comes from `package.json`. Files listed in `.vscodeignore` are
-excluded from the package.
+## Disclaimer
 
-## Running the theme locally
+Codesidian is an independent color theme for Visual Studio Code. It is **not affiliated with, endorsed by, or sponsored by Obsidian** or its creators. "Obsidian" is a registered trademark of Obsidian. The theme is inspired by Obsidian's visual style but is not an official product of any kind.
 
-To preview changes without packaging:
+## License
 
-1. Open this folder in VS Code.
-2. Press `F5` to launch an Extension Development Host window with the theme loaded.
-3. Open the color theme picker via `Preferences: Color Theme` (`Cmd+K Cmd+T`
-  on macOS, `Ctrl+K Ctrl+T` on Windows/Linux) and select **Codesidian**.
-
-Edits to `themes/Codesidian-color-theme.json` are applied to the development
-host automatically.
-
-## Installing the theme
-
-
-
-### From the packaged `.vsix`
-
-```sh
-code --install-extension codesidian-<version>.vsix
-```
-
-Or, in VS Code: open the Extensions view, click the `...` menu, and choose
-**Install from VSIX...**.
-
-### Manual install
-
-Copy this folder into `<user home>/.vscode/extensions` and restart VS Code.
-
-## Publishing
-
-To publish to the Visual Studio Marketplace:
-
-```sh
-vsce publish
-```
-
-See the [publishing documentation](https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
-for details on setting up a publisher and access token.
+MIT

@@ -3,12 +3,40 @@
   "displayName": "Codesidian",
   "description": "An Obsidian inspired color theme.",
   "version": "0.0.1",
+  "publisher": "lukakuterovac",
+  "author": "Luka Kuterovac <luka.kuterovac@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lukakuterovac/codesidian"
+  },
+  "homepage": "https://github.com/lukakuterovac/codesidian",
+  "bugs": {
+    "url": "https://github.com/lukakuterovac/codesidian/issues"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1e1e2e",
+    "theme": "dark"
+  },
+  "keywords": [
+    "theme",
+    "color-theme",
+    "obsidian",
+    "codesidian",
+    "dark",
+    "obsidian-theme"
+  ],
   "engines": {
     "vscode": "^1.125.0"
   },
   "categories": [
     "Themes"
   ],
+  "pricing": "Free",
+  "sponsor": {
+    "url": "https://github.com/sponsors/lukakuterovac"
+  },
   "contributes": {
     "themes": [
       {
@@ -17,5 +45,15 @@
         "path": "./themes/codesidian-color-theme.json"
       }
     ]
-  }
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish",
+    "lint": "npx @vscode/vsce lint"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.2.1"
+  },
+  "markdown": "github",
+  "qna": "marketplace"
 }
