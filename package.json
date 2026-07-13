@@ -42,14 +42,13 @@
       {
         "label": "Codesidian",
         "uiTheme": "vs-dark",
-        "path": "./themes/codesidian-color-theme.json"
+        "path": "./themes/Codesidian-color-theme.json"
       }
     ]
   },
   "scripts": {
     "package": "vsce package",
-    "publish": "vsce publish",
-    "lint": "npx @vscode/vsce lint"
+    "publish": "vsce publish"
   },
   "devDependencies": {
     "@vscode/vsce": "^3.2.1"
