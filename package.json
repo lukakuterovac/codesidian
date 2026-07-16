@@ -43,6 +43,11 @@
         "label": "Codesidian",
         "uiTheme": "vs-dark",
         "path": "./themes/Codesidian-color-theme.json"
+      },
+      {
+        "label": "Codesidian OLED",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Codesidian-OLED-color-theme.json"
       }
     ]
   },
