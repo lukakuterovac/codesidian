@@ -42,11 +42,12 @@
       {
         "label": "Codesidian",
         "uiTheme": "vs-dark",
-        "path": "./themes/Codesidian-color-theme.json"
+        "path": "./themes/vscode/Codesidian-color-theme.json"
       }
     ]
   },
   "scripts": {
+    "convert:zed": "node scripts/convert-to-zed.js",
     "package": "vsce package",
     "publish": "vsce publish"
   },
