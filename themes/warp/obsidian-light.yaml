@@ -1,0 +1,25 @@
+---
+name: Codesidian Light
+accent: "#6849d6"
+background: "#fafafc"
+foreground: "#2b2f36"
+details: lighter
+terminal_colors:
+  normal:
+    black: "#24292f"
+    red: "#d1242f"
+    green: "#1e9d4e"
+    yellow: "#8a7d00"
+    blue: "#0969da"
+    magenta: "#8250df"
+    cyan: "#0e8f8c"
+    white: "#6e7781"
+  bright:
+    black: "#57606a"
+    red: "#d1242f"
+    green: "#1e9d4e"
+    yellow: "#8a7d00"
+    blue: "#0969da"
+    magenta: "#8250df"
+    cyan: "#0e8f8c"
+    white: "#8c959f"

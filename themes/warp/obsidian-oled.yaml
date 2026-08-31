@@ -1,0 +1,25 @@
+---
+name: Codesidian OLED
+accent: "#7f6df2"
+background: "#000000"
+foreground: "#dcddde"
+details: darker
+terminal_colors:
+  normal:
+    black: "#000000"
+    red: "#fb464c"
+    green: "#44cf6e"
+    yellow: "#e0de71"
+    blue: "#027aff"
+    magenta: "#a882ff"
+    cyan: "#53dfdd"
+    white: "#dcddde"
+  bright:
+    black: "#666666"
+    red: "#fb464c"
+    green: "#44cf6e"
+    yellow: "#e0de71"
+    blue: "#027aff"
+    magenta: "#a882ff"
+    cyan: "#53dfdd"
+    white: "#dcddde"
